@@ -25,9 +25,9 @@ Eventuali immagini linkate si trovano nella cartella `img`
 
 🟢 Chapter O ~ Bit Manipulation
 
-🔵 Chapter 7 ~ Scope, Duration, and Linkage // TODO: 7.8
+🟢 Chapter 7 ~ Scope, Duration, and Linkage
 
-🔴 Chapter 8 ~ Control Flow
+🔵 Chapter 8 ~ Control Flow // TODO: 8.2 ~ If Statements and blocks
 
 🔴 Chapter 9 ~ Error Detection and Handling
 
