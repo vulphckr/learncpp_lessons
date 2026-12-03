@@ -27,7 +27,7 @@ Eventuali immagini linkate si trovano nella cartella `img`
 
 🟢 Chapter 7 ~ Scope, Duration, and Linkage
 
-🔵 Chapter 8 ~ Control Flow // TODO: 8.10 ~ For statements
+🔵 Chapter 8 ~ Control Flow // TODO: 8.10 ~ Break and continue
 
 🔴 Chapter 9 ~ Error Detection and Handling
 
